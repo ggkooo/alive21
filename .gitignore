@@ -1,0 +1,8 @@
+graphify-out/
+CLAUDE.md
+.claude/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

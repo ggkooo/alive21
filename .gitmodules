@@ -1,0 +1,8 @@
+[submodule "b-alive21"]
+	path = b-alive21
+	url = git@github.com:ggkooo/b-alive21.git
+	branch = master
+[submodule "f-alive21"]
+	path = f-alive21
+	url = git@github.com:ggkooo/f-alive21.git
+	branch = master
